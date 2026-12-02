@@ -1,0 +1,24 @@
+@{
+    ViewData["Title"] = "Home";
+}
+
+<div class="text-center mt-4">
+    <h1 class="display-5">Product Store</h1>
+    <p class="lead">The same product system rebuilt with the MVC pattern: Controllers, Models and Views, with a Repository for all database work.</p>
+    <a asp-controller="Products" asp-action="Index" class="btn btn-primary btn-lg mt-2">Open Products</a>
+</div>
+
+<div class="row mt-5 text-center">
+    <div class="col-md-4">
+        <h4>MVC Pattern</h4>
+        <p>Requests go to a controller, data comes from the model, and the view only displays it.</p>
+    </div>
+    <div class="col-md-4">
+        <h4>Product Photos</h4>
+        <p>Products are added and updated with photos, validated and stored with unique names.</p>
+    </div>
+    <div class="col-md-4">
+        <h4>Same Database</h4>
+        <p>Uses the same products table as Lab 08, so both applications work on the same data.</p>
+    </div>
+</div>
